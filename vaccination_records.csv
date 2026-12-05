@@ -1,0 +1,11 @@
+patient_id,vaccine,dose_number,date,record_status
+P1001,Hepatitis B,1.0,2025-01-10,Recorded
+P1001,Hepatitis B,2.0,2025-02-10,Recorded
+P1001,MMR,1.0,2025-03-15,Recorded
+P1001,Polio,1.0,2025-04-20,Recorded
+P1002,Hepatitis B,1.0,2025-02-05,Recorded
+P1002,MMR,1.0,2025-03-25,Recorded
+P1002,Influenza,,,Missing entry
+P1003,Polio,1.0,2025-01-12,Recorded
+P1003,MMR,,,Missing entry
+P1003,Influenza,1.0,2025-10-05,Recorded
